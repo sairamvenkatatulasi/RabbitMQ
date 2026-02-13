@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pika
+pydantic
+python-dotenv
+pytest
+requests
+
